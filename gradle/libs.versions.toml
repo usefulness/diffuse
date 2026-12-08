@@ -19,7 +19,7 @@ javaDiffUtils = "4.18"
 picnic = "0.7.0"
 kotlin = "2.5.0"
 ktlint-gradle-plugin = "0.14.0"
-r8 = "9.6.0"
+r8 = "9.6.1"
 assertJ = "3.27.7"
 ktlint = "1.8.0"
 
